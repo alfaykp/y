@@ -1,0 +1,27 @@
+CHALLENGE 1
+rocket = 10
+
+while rocket > 0:
+    rocket = rocket - 1
+    print(f'hitung mundur: {rocket}')
+print('blasssttt offff')
+
+
+CHALLENGE 2
+ewan_favorit = ['anjing','singa','elang','monyet','gajah']
+
+for hewan in hewan_favorit:
+    print(f'hewan favorit saya adalah {hewan},karena hewan ini hebat')
+
+
+CHALLENGE 3
+kata_rahasia = "python"
+
+while True :
+    tebakan = input('tebak kata rahasianya:')
+
+    if tebakan == kata_rahasia:
+        print("kamu benar")
+        break
+    else:
+        print("salah,coba lagi")
